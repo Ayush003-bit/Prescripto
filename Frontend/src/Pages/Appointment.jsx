@@ -27,7 +27,7 @@ import axios from 'axios';
 
        
   const getAvailableSlots = async () => {
-  if (!docInfo || !docInfo.slots_booked) return; // 🛑 guard against null
+  if (!docInfo || !docInfo.slots_booked) return; //  guard against null
 
   let today = new Date();
   let allSlots = []; // collect slots here

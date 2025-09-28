@@ -1,9 +1,10 @@
 
 import express from 'express'
-import { doctorList } from '../Controllers/doctorControllers.js'
+import { doctorList, doctorLogin } from '../Controllers/doctorControllers.js'
 
 const doctorRouter = express.Router()
 
 doctorRouter.get('/list', doctorList)
+doctorRouter.post('/login', doctorLogin);
 
 export default doctorRouter
