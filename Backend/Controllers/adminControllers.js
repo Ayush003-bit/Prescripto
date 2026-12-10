@@ -15,7 +15,7 @@ import userModel from "../models/userModels.js"
 const addDoctor = async (req, res) => {
        try {
              
-        const {name, email, password,  image, speciality, degree, experience, about, available, fees, address, date} = req.body;
+        const {name, email, password, speciality, degree, experience, about, available, fees, address} = req.body;
 
         const imageFile = req.file;
 
