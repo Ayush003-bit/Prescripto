@@ -1,0 +1,38 @@
+
+# Goal:- I have to lint, build and test the code for frontend & backend
+# Then push the images to the docker hub
+
+name: CI
+
+on:
+  push:
+    branches: [master]
+
+
+#jobs
+
+jobs:
+
+  frontend:
+    runs-on: ubuntu-latest
+
+    steps:
+      - name: Checkout the code
+        uses: actions/checkout@v7
+
+      - name: setup Nodejs linter
+        uses: actions/setup-node@v7
+        with:
+          node-version: '24'
+          cache: npm
+          cache-dependency-path: Frontend\package-lock.json
+
+      - name: Install npm packages
+        run: npm ci
+
+      - name: Run linter
+        run: npm run lint
+
+  backend:
+
+  admin:
