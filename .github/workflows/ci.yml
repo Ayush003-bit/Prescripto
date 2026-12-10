@@ -29,6 +29,7 @@ jobs:
 
       - name: Install npm packages
         run: npm install
+        working-directory: Frontend
 
       - name: Run linter
         run: npm run lint
