@@ -101,7 +101,7 @@ import { useNavigate } from "react-router-dom";
                       initPay(data.order);
                   }
              } catch (error) {
-              
+                console.log(error);
              }
        }
 
